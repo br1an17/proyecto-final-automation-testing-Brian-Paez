@@ -1,0 +1,28 @@
+2026-12-03 22:21:02,669 [INFO] test_posts: Test GET /posts/1 aprobado
+2026-12-03 22:21:02,891 [INFO] test_posts: Test POST /posts aprobado
+2026-12-03 22:21:03,094 [INFO] test_posts: Test DELETE /posts/1 aprobado
+2026-12-03 22:21:03,312 [INFO] test_posts: Test GET /posts/999999 (404) aprobado
+2026-12-03 22:21:10,213 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:11,400 [INFO] test_cart: Test de agregar mochila al carrito aprobado
+2026-12-03 22:21:11,401 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:21:14,709 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:15,398 [INFO] test_cart_contents: Test de contenido del carrito aprobado
+2026-12-03 22:21:15,399 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:21:18,675 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:30,602 [ERROR] conftest: Fallo en test_compra_exitosa_completa. Captura guardada en reports/screenshots/test_compra_exitosa_completa_20261203_222130.png
+2026-12-03 22:21:30,603 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:21:33,966 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:46,606 [ERROR] conftest: Fallo en test_validacion_nombre_obligatorio_en_checkout. Captura guardada en reports/screenshots/test_validacion_nombre_obligatorio_en_checkout_20261203_222145.png
+2026-12-03 22:21:46,607 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:21:49,874 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:50,800 [INFO] test_login: Test de login exitoso aprobado
+2026-12-03 22:21:50,801 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:21:54,044 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:21:54,585 [INFO] test_login: Test de login invalido aprobado
+2026-12-03 22:21:54,586 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:22:48,862 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:22:50,522 [INFO] test_checkout_validation: Test de validacion de nombre en checkout aprobado
+2026-12-03 22:22:50,523 [INFO] conftest: Cerrando navegador Chrome
+2026-12-03 22:22:53,758 [INFO] conftest: Navegador Chrome iniciado
+2026-12-03 22:22:55,161 [INFO] test_checkout_success: Test de compra exitosa completa aprobado
+2026-12-03 22:22:55,162 [INFO] conftest: Cerrando navegador Chrome

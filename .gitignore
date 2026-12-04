@@ -5,3 +5,5 @@ venv/
 .venv/
 reports/logs/*.log
 reports/screenshots/*.png
+config.bat
+node_modules
